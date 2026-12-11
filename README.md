@@ -160,8 +160,6 @@ This project is developed for educational and demonstration purposes only. Predi
 
 **Vinay Awari**
 
-- GitHub: [Vinay1213143](https://github.com/Vinay1213143)
-- LinkedIn: [Vinay Awari](https://linkedin.com/in/vinayawari)
 
 ---
 

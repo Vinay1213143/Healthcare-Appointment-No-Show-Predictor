@@ -1,0 +1,501 @@
+Patient_Age,Gender,Appointment_Type,Days_Until_Appointment,Previous_No_Shows,SMS_Reminder_Sent,No_Show
+78,Male,General Checkup,14,1,Yes,No
+91,Female,Specialist,21,0,Yes,No
+82,Male,General Checkup,28,0,Yes,No
+92,Other,General Checkup,26,0,Yes,No
+51,Female,General Checkup,12,1,Yes,No
+47,Female,General Checkup,16,2,Yes,No
+4,Female,Specialist,30,2,Yes,Yes
+7,Female,General Checkup,20,0,Yes,No
+35,Female,Follow-up,23,2,No,Yes
+48,Male,Follow-up,2,1,No,Yes
+73,Male,Specialist,27,1,No,No
+72,Male,Follow-up,5,0,No,No
+45,Male,General Checkup,4,1,Yes,No
+81,Male,General Checkup,21,2,No,Yes
+81,Female,Specialist,25,0,Yes,No
+72,Other,General Checkup,16,2,Yes,No
+19,Male,Specialist,22,1,Yes,No
+63,Female,General Checkup,24,0,Yes,No
+38,Male,Specialist,1,0,No,No
+67,Female,Follow-up,25,0,No,No
+59,Female,Follow-up,14,0,Yes,No
+69,Female,Specialist,4,2,No,Yes
+13,Female,Specialist,25,0,Yes,No
+47,Male,Specialist,19,2,Yes,No
+61,Female,Specialist,5,2,Yes,No
+31,Female,General Checkup,5,0,Yes,No
+80,Male,General Checkup,26,2,No,Yes
+22,Female,Specialist,17,5,No,Yes
+93,Male,Follow-up,17,1,No,No
+86,Female,General Checkup,3,2,Yes,No
+43,Male,Specialist,16,5,No,Yes
+67,Male,Specialist,24,1,Yes,No
+54,Female,Specialist,13,0,No,No
+10,Female,Specialist,13,2,Yes,No
+42,Male,General Checkup,12,1,Yes,No
+64,Male,Specialist,6,1,Yes,No
+21,Female,Follow-up,11,0,Yes,No
+80,Male,Specialist,22,1,Yes,No
+76,Male,General Checkup,14,0,Yes,No
+66,Female,Specialist,18,3,Yes,No
+41,Female,Follow-up,30,0,Yes,No
+24,Male,General Checkup,10,0,Yes,No
+35,Female,Follow-up,14,0,Yes,No
+56,Female,Follow-up,11,0,Yes,No
+30,Female,Specialist,2,1,Yes,No
+57,Female,Follow-up,16,3,Yes,Yes
+94,Male,Follow-up,2,2,No,Yes
+47,Male,Follow-up,18,0,No,No
+35,Male,Specialist,19,0,Yes,No
+19,Female,General Checkup,3,2,No,Yes
+8,Male,General Checkup,2,3,No,Yes
+26,Female,Specialist,25,0,No,Yes
+71,Male,General Checkup,15,0,Yes,No
+30,Male,General Checkup,11,0,Yes,No
+7,Female,Follow-up,7,3,Yes,No
+67,Male,Follow-up,23,1,Yes,No
+65,Male,Specialist,28,0,Yes,No
+36,Female,Follow-up,28,0,Yes,No
+25,Male,Follow-up,16,3,No,Yes
+37,Female,General Checkup,6,0,No,No
+1,Female,General Checkup,10,0,Yes,No
+15,Male,Specialist,17,1,Yes,No
+37,Female,Specialist,0,0,Yes,No
+13,Female,General Checkup,2,0,No,No
+8,Male,Specialist,3,2,Yes,No
+5,Male,General Checkup,12,3,Yes,Yes
+60,Male,Specialist,5,2,Yes,No
+73,Female,Follow-up,25,3,Yes,Yes
+1,Male,Specialist,13,1,Yes,No
+36,Female,Follow-up,4,2,Yes,No
+35,Female,Follow-up,15,0,No,No
+66,Female,Follow-up,14,1,No,No
+63,Male,Follow-up,14,5,No,Yes
+23,Male,Follow-up,29,0,No,Yes
+9,Female,Specialist,3,0,Yes,No
+34,Male,General Checkup,7,0,Yes,No
+46,Male,Specialist,26,0,No,No
+78,Male,Specialist,15,0,No,No
+4,Male,General Checkup,27,2,Yes,Yes
+30,Female,General Checkup,15,4,Yes,Yes
+75,Male,Follow-up,29,0,Yes,No
+72,Male,Follow-up,3,0,Yes,No
+3,Male,Follow-up,12,0,Yes,No
+14,Female,General Checkup,25,3,Yes,Yes
+60,Female,General Checkup,27,0,Yes,No
+77,Male,General Checkup,12,0,Yes,No
+45,Female,General Checkup,1,0,No,No
+34,Female,General Checkup,30,0,Yes,No
+45,Female,General Checkup,2,0,Yes,No
+61,Female,Follow-up,21,2,Yes,No
+83,Male,Specialist,7,1,No,No
+16,Male,General Checkup,23,1,Yes,Yes
+66,Male,General Checkup,14,0,No,No
+40,Male,Specialist,10,1,Yes,No
+17,Other,General Checkup,30,1,No,Yes
+34,Male,Follow-up,8,0,No,No
+16,Male,General Checkup,6,1,Yes,No
+60,Female,General Checkup,12,0,Yes,No
+66,Female,General Checkup,1,2,Yes,No
+66,Male,General Checkup,7,0,Yes,No
+90,Male,Specialist,6,5,Yes,No
+13,Male,Specialist,23,0,Yes,No
+56,Female,Specialist,11,2,Yes,No
+31,Male,General Checkup,18,1,Yes,No
+34,Male,Specialist,6,1,Yes,No
+39,Female,Specialist,9,0,Yes,No
+67,Male,Follow-up,28,0,Yes,No
+8,Female,General Checkup,24,2,Yes,Yes
+87,Female,General Checkup,15,0,Yes,No
+78,Male,Specialist,2,0,Yes,No
+55,Female,Specialist,29,1,No,Yes
+27,Female,Specialist,9,0,Yes,No
+93,Male,General Checkup,5,0,Yes,No
+53,Female,Specialist,17,0,Yes,No
+39,Female,Follow-up,17,0,No,Yes
+65,Female,Specialist,4,2,No,No
+17,Male,Follow-up,20,1,No,Yes
+30,Female,Specialist,28,2,Yes,No
+53,Male,Follow-up,6,4,Yes,Yes
+13,Male,Follow-up,27,0,Yes,No
+21,Male,General Checkup,1,0,Yes,No
+19,Male,Follow-up,10,0,No,No
+53,Female,General Checkup,29,0,Yes,No
+19,Male,Follow-up,12,3,No,Yes
+57,Male,Specialist,22,0,Yes,No
+25,Female,General Checkup,4,0,No,Yes
+86,Male,Specialist,29,0,Yes,No
+31,Male,Follow-up,5,1,Yes,No
+81,Male,General Checkup,23,1,Yes,No
+55,Male,Specialist,25,0,Yes,No
+23,Male,Specialist,28,4,Yes,Yes
+32,Female,Follow-up,13,0,No,No
+62,Male,General Checkup,11,0,Yes,No
+74,Male,General Checkup,3,3,Yes,No
+10,Female,General Checkup,28,0,Yes,No
+72,Female,Specialist,22,3,Yes,No
+54,Male,Specialist,5,5,No,Yes
+52,Female,Follow-up,9,1,No,Yes
+20,Male,General Checkup,17,2,No,Yes
+32,Female,Specialist,14,0,No,Yes
+14,Female,General Checkup,7,3,No,Yes
+50,Male,General Checkup,25,0,Yes,No
+28,Female,Specialist,8,1,No,Yes
+53,Male,Specialist,4,3,Yes,No
+24,Female,Specialist,9,4,Yes,Yes
+79,Male,Follow-up,19,2,Yes,No
+22,Female,Specialist,5,0,No,No
+30,Female,Follow-up,15,4,No,Yes
+63,Female,Follow-up,23,1,Yes,No
+4,Male,Specialist,26,3,No,Yes
+77,Female,Follow-up,30,1,No,Yes
+59,Female,Specialist,2,0,Yes,No
+87,Female,General Checkup,9,0,Yes,No
+8,Female,Specialist,10,1,No,Yes
+82,Female,General Checkup,10,2,Yes,No
+12,Male,Specialist,16,0,Yes,No
+31,Male,Specialist,3,1,Yes,No
+78,Female,General Checkup,30,0,Yes,No
+34,Male,General Checkup,3,2,No,No
+82,Female,Follow-up,16,0,Yes,No
+75,Female,Specialist,8,0,No,No
+76,Female,General Checkup,18,0,No,Yes
+49,Male,Specialist,4,0,No,No
+79,Female,Specialist,21,0,Yes,No
+57,Female,Specialist,23,0,Yes,No
+93,Female,Follow-up,5,0,Yes,No
+26,Female,Specialist,2,3,Yes,Yes
+18,Male,General Checkup,21,2,No,Yes
+86,Female,Follow-up,0,0,Yes,No
+38,Female,Follow-up,19,5,Yes,Yes
+81,Male,General Checkup,21,0,Yes,No
+87,Male,General Checkup,15,1,No,Yes
+88,Female,General Checkup,22,1,No,No
+50,Female,Specialist,10,0,Yes,No
+8,Other,Specialist,12,0,No,No
+41,Female,Specialist,26,0,Yes,No
+6,Male,Follow-up,9,0,Yes,No
+69,Male,Follow-up,2,1,No,Yes
+44,Male,General Checkup,8,0,Yes,No
+64,Male,General Checkup,27,0,No,No
+29,Male,General Checkup,11,0,Yes,No
+28,Male,General Checkup,22,0,Yes,No
+11,Male,Specialist,13,0,No,No
+65,Female,Follow-up,0,0,Yes,No
+19,Male,General Checkup,17,2,No,Yes
+9,Female,Specialist,16,0,No,Yes
+27,Female,Follow-up,26,0,Yes,No
+34,Male,General Checkup,8,1,Yes,No
+44,Male,General Checkup,8,0,Yes,No
+68,Male,Specialist,22,1,Yes,No
+82,Male,General Checkup,9,1,Yes,No
+15,Female,Follow-up,18,0,Yes,No
+51,Male,General Checkup,28,0,Yes,No
+13,Male,General Checkup,14,0,Yes,No
+83,Male,Specialist,4,0,No,No
+49,Other,Follow-up,14,0,No,No
+70,Female,General Checkup,19,0,No,Yes
+56,Female,General Checkup,22,0,Yes,No
+76,Male,General Checkup,29,0,No,Yes
+51,Female,General Checkup,24,1,Yes,No
+37,Female,General Checkup,27,1,No,Yes
+17,Female,Specialist,1,0,No,No
+58,Other,General Checkup,12,0,Yes,No
+87,Male,General Checkup,23,2,Yes,No
+90,Female,Follow-up,15,1,No,Yes
+29,Female,General Checkup,14,2,No,Yes
+33,Male,General Checkup,24,0,No,Yes
+60,Male,General Checkup,9,1,Yes,No
+91,Female,Follow-up,13,0,Yes,No
+89,Male,General Checkup,9,0,Yes,No
+55,Female,Follow-up,24,0,No,No
+10,Female,Follow-up,13,0,Yes,No
+47,Female,General Checkup,25,0,No,No
+23,Male,Follow-up,29,0,Yes,Yes
+85,Female,General Checkup,22,2,Yes,No
+21,Male,General Checkup,30,3,Yes,Yes
+13,Female,Follow-up,8,0,No,No
+33,Male,Specialist,24,0,Yes,No
+24,Female,Specialist,13,0,Yes,No
+11,Female,General Checkup,2,1,Yes,No
+17,Female,Specialist,19,0,Yes,No
+68,Female,Follow-up,15,5,Yes,Yes
+47,Female,General Checkup,1,0,No,No
+25,Female,General Checkup,9,0,Yes,No
+94,Male,General Checkup,2,1,Yes,No
+73,Female,General Checkup,10,2,No,Yes
+21,Male,Follow-up,10,0,No,Yes
+84,Female,General Checkup,20,0,Yes,No
+83,Male,Follow-up,20,5,Yes,Yes
+83,Male,General Checkup,21,0,No,No
+12,Female,Specialist,12,3,No,Yes
+37,Male,General Checkup,6,0,No,No
+42,Male,General Checkup,22,2,Yes,Yes
+17,Female,General Checkup,16,1,Yes,Yes
+48,Female,General Checkup,29,0,No,Yes
+28,Female,Specialist,1,2,Yes,No
+41,Male,Follow-up,11,0,Yes,No
+47,Female,Specialist,24,0,No,No
+18,Male,General Checkup,9,1,Yes,No
+78,Female,General Checkup,17,0,Yes,No
+71,Female,General Checkup,21,1,Yes,No
+13,Female,Specialist,26,0,Yes,No
+82,Male,Follow-up,10,0,Yes,No
+13,Male,Follow-up,15,0,No,No
+31,Male,General Checkup,16,0,Yes,No
+2,Male,Specialist,18,0,Yes,No
+16,Male,Specialist,17,1,No,Yes
+9,Female,Specialist,2,3,Yes,No
+73,Male,Specialist,20,2,Yes,No
+38,Female,Specialist,26,0,No,No
+75,Male,Specialist,25,0,No,Yes
+54,Female,General Checkup,15,0,Yes,No
+56,Female,Follow-up,5,0,No,No
+86,Male,General Checkup,24,0,Yes,No
+87,Male,Specialist,11,0,No,No
+45,Female,General Checkup,10,0,Yes,No
+34,Male,Specialist,14,3,No,Yes
+9,Female,Follow-up,14,0,Yes,No
+88,Female,Follow-up,15,0,Yes,No
+8,Female,Follow-up,9,0,Yes,No
+7,Male,Specialist,11,0,Yes,No
+36,Female,Specialist,27,2,No,Yes
+18,Female,Specialist,12,0,Yes,No
+3,Female,Follow-up,3,0,Yes,No
+28,Male,General Checkup,6,0,Yes,No
+70,Female,Follow-up,21,0,Yes,No
+44,Female,Follow-up,1,0,No,No
+21,Female,Specialist,25,2,No,Yes
+28,Male,General Checkup,26,2,Yes,Yes
+54,Female,General Checkup,26,2,No,Yes
+54,Male,Follow-up,26,0,No,No
+65,Female,General Checkup,14,2,Yes,No
+21,Female,Follow-up,30,0,Yes,Yes
+13,Female,Specialist,7,0,No,No
+57,Female,General Checkup,6,1,Yes,No
+49,Male,Follow-up,30,0,No,Yes
+54,Other,Specialist,14,0,Yes,No
+10,Male,Specialist,22,1,Yes,No
+53,Female,Specialist,13,0,Yes,No
+44,Female,General Checkup,30,1,Yes,No
+47,Female,Follow-up,7,0,No,No
+53,Male,General Checkup,27,2,Yes,Yes
+74,Female,Follow-up,11,4,Yes,Yes
+46,Female,Follow-up,12,2,No,Yes
+13,Male,General Checkup,29,0,Yes,No
+37,Female,Specialist,10,0,Yes,No
+24,Male,Specialist,16,0,No,No
+2,Male,General Checkup,30,0,No,Yes
+86,Male,Follow-up,28,0,Yes,No
+81,Male,General Checkup,16,1,Yes,No
+14,Female,General Checkup,23,0,Yes,No
+10,Male,Specialist,3,5,Yes,Yes
+35,Male,Specialist,20,0,Yes,No
+25,Male,Specialist,7,0,Yes,No
+3,Female,Follow-up,4,0,Yes,No
+17,Female,Specialist,25,3,Yes,Yes
+12,Male,Specialist,15,2,Yes,No
+54,Male,General Checkup,3,2,Yes,No
+24,Female,General Checkup,27,3,No,Yes
+29,Male,General Checkup,21,0,No,Yes
+43,Female,General Checkup,28,0,Yes,No
+25,Male,Specialist,14,0,Yes,No
+60,Female,General Checkup,11,1,Yes,No
+90,Male,General Checkup,4,0,Yes,No
+65,Female,General Checkup,29,0,Yes,No
+84,Male,Follow-up,22,3,Yes,Yes
+28,Other,Follow-up,15,5,Yes,Yes
+16,Male,Specialist,13,2,No,Yes
+47,Female,Follow-up,9,1,Yes,No
+81,Male,Follow-up,6,1,Yes,No
+92,Male,Specialist,12,0,No,No
+58,Female,General Checkup,19,0,Yes,No
+76,Male,Follow-up,27,1,Yes,No
+27,Female,Specialist,28,1,Yes,Yes
+53,Female,Specialist,4,0,Yes,No
+42,Female,Follow-up,28,3,No,Yes
+59,Male,Specialist,2,0,Yes,No
+47,Female,Specialist,14,0,Yes,No
+94,Male,Follow-up,3,1,Yes,No
+34,Female,General Checkup,14,0,Yes,No
+37,Female,Specialist,13,0,No,No
+6,Female,Specialist,19,0,No,Yes
+7,Female,Specialist,18,1,Yes,No
+25,Female,Follow-up,12,0,Yes,No
+33,Male,General Checkup,9,1,Yes,No
+55,Female,Specialist,20,1,No,Yes
+58,Male,General Checkup,4,0,Yes,No
+7,Female,Specialist,26,5,Yes,Yes
+57,Female,Specialist,22,0,Yes,No
+12,Female,Follow-up,19,4,Yes,Yes
+16,Male,General Checkup,28,0,Yes,No
+80,Female,Specialist,19,4,Yes,Yes
+43,Male,General Checkup,24,0,Yes,No
+77,Male,Follow-up,5,0,Yes,No
+7,Male,Follow-up,30,0,Yes,No
+51,Male,Follow-up,3,0,No,No
+73,Male,Follow-up,1,1,Yes,No
+32,Female,Follow-up,21,0,Yes,No
+75,Male,General Checkup,15,1,Yes,No
+8,Male,General Checkup,17,0,Yes,No
+87,Female,Specialist,4,0,Yes,No
+89,Male,Follow-up,21,2,No,Yes
+72,Female,Follow-up,3,0,Yes,No
+45,Female,General Checkup,29,1,No,Yes
+86,Female,Follow-up,12,1,Yes,No
+59,Female,Specialist,18,2,Yes,No
+4,Female,Specialist,22,0,Yes,No
+67,Female,General Checkup,1,1,Yes,No
+29,Male,General Checkup,12,4,No,Yes
+29,Female,Specialist,10,1,No,Yes
+28,Male,Specialist,29,0,No,Yes
+77,Female,General Checkup,21,1,No,Yes
+79,Male,Specialist,28,1,No,Yes
+87,Female,Follow-up,3,1,Yes,No
+44,Male,Follow-up,21,0,Yes,No
+90,Female,Follow-up,19,0,Yes,No
+4,Male,General Checkup,19,2,Yes,Yes
+90,Female,General Checkup,14,0,No,No
+9,Female,Specialist,3,1,Yes,No
+5,Male,General Checkup,8,0,Yes,No
+56,Female,General Checkup,6,0,Yes,No
+84,Female,General Checkup,18,0,Yes,No
+50,Female,General Checkup,18,0,Yes,No
+75,Male,General Checkup,5,4,Yes,Yes
+15,Male,General Checkup,5,3,Yes,No
+32,Male,General Checkup,19,1,Yes,No
+28,Male,General Checkup,14,0,Yes,No
+22,Female,Specialist,14,1,Yes,No
+17,Male,Specialist,24,1,Yes,Yes
+59,Female,Specialist,19,1,Yes,No
+90,Male,General Checkup,8,0,Yes,No
+71,Female,General Checkup,3,1,Yes,No
+57,Female,Specialist,17,1,Yes,No
+26,Female,Specialist,17,5,Yes,Yes
+25,Male,Specialist,4,0,Yes,No
+10,Male,General Checkup,19,1,Yes,No
+45,Male,Follow-up,22,1,Yes,No
+83,Male,General Checkup,29,0,No,No
+11,Male,Specialist,10,0,Yes,No
+77,Male,Specialist,4,0,No,No
+53,Male,Specialist,21,0,Yes,No
+72,Female,General Checkup,25,0,Yes,No
+68,Male,General Checkup,3,1,Yes,No
+28,Female,Follow-up,28,1,Yes,Yes
+75,Male,General Checkup,11,1,Yes,No
+65,Female,General Checkup,1,3,Yes,No
+49,Female,General Checkup,12,0,Yes,No
+47,Female,Follow-up,9,0,Yes,No
+52,Female,General Checkup,8,1,Yes,No
+88,Male,Follow-up,9,0,Yes,No
+54,Female,Specialist,30,0,Yes,No
+60,Male,Follow-up,6,0,Yes,No
+57,Male,Follow-up,3,0,No,No
+47,Female,Specialist,18,2,No,Yes
+31,Female,General Checkup,9,0,No,No
+46,Male,General Checkup,29,0,Yes,No
+26,Female,General Checkup,30,0,No,Yes
+5,Female,Specialist,2,1,No,No
+84,Male,General Checkup,24,0,Yes,No
+52,Male,General Checkup,20,1,Yes,No
+75,Male,General Checkup,28,0,No,No
+54,Male,Follow-up,30,0,Yes,No
+33,Male,General Checkup,18,0,Yes,No
+50,Male,General Checkup,30,0,Yes,No
+38,Male,General Checkup,20,0,Yes,No
+27,Female,Follow-up,1,0,No,No
+15,Female,Specialist,26,3,Yes,Yes
+61,Other,General Checkup,19,0,Yes,No
+21,Male,General Checkup,9,1,Yes,No
+46,Female,General Checkup,1,0,Yes,No
+69,Female,General Checkup,1,0,Yes,No
+6,Female,Follow-up,27,0,Yes,No
+38,Male,Follow-up,23,3,No,Yes
+62,Female,Specialist,16,0,Yes,No
+86,Male,Follow-up,15,0,Yes,No
+62,Male,General Checkup,15,0,Yes,No
+82,Female,Specialist,13,0,Yes,No
+78,Female,Follow-up,6,0,No,No
+74,Male,General Checkup,20,1,No,No
+46,Female,Follow-up,30,0,No,Yes
+13,Female,General Checkup,10,0,Yes,No
+94,Female,General Checkup,23,1,Yes,No
+3,Female,General Checkup,0,0,Yes,No
+94,Male,General Checkup,10,0,Yes,No
+6,Other,Specialist,22,0,No,No
+93,Female,Follow-up,20,1,No,Yes
+8,Male,Specialist,3,0,No,No
+44,Female,Follow-up,6,0,No,No
+33,Female,Follow-up,25,0,No,Yes
+81,Female,General Checkup,14,1,Yes,No
+75,Female,Specialist,17,0,Yes,No
+77,Female,General Checkup,11,1,Yes,No
+50,Female,Specialist,30,2,Yes,No
+11,Female,Follow-up,16,1,Yes,No
+28,Female,General Checkup,0,0,Yes,No
+70,Male,Specialist,10,0,No,No
+41,Female,Specialist,27,0,Yes,No
+16,Male,Specialist,0,0,No,No
+68,Female,General Checkup,14,0,No,No
+48,Female,General Checkup,27,2,Yes,No
+56,Female,General Checkup,20,0,Yes,No
+64,Female,General Checkup,9,0,Yes,No
+59,Female,General Checkup,6,1,No,Yes
+90,Male,Specialist,1,1,No,No
+62,Female,General Checkup,9,0,No,No
+76,Male,Follow-up,23,2,Yes,Yes
+11,Male,Specialist,3,0,Yes,No
+89,Male,Specialist,11,1,Yes,No
+18,Female,General Checkup,18,2,No,Yes
+19,Female,Specialist,25,1,Yes,No
+87,Female,Follow-up,10,1,Yes,No
+55,Male,General Checkup,7,0,Yes,No
+82,Female,General Checkup,17,0,Yes,No
+26,Male,Follow-up,10,1,Yes,No
+6,Male,General Checkup,10,0,Yes,No
+4,Female,General Checkup,12,2,Yes,No
+29,Male,General Checkup,2,0,Yes,No
+59,Male,General Checkup,11,0,No,No
+17,Male,Specialist,2,0,No,No
+43,Male,General Checkup,9,0,Yes,No
+80,Male,Follow-up,26,1,No,Yes
+66,Male,Follow-up,16,1,Yes,No
+34,Female,Specialist,21,1,Yes,No
+8,Female,Specialist,1,2,No,Yes
+13,Female,Follow-up,16,2,No,Yes
+8,Other,General Checkup,15,2,No,Yes
+94,Male,Follow-up,1,0,Yes,No
+94,Female,Follow-up,27,1,Yes,No
+65,Other,Specialist,21,0,No,No
+43,Male,Specialist,29,0,Yes,No
+39,Female,General Checkup,19,1,Yes,No
+81,Male,General Checkup,5,0,No,No
+59,Male,Follow-up,27,0,No,Yes
+84,Male,General Checkup,24,0,No,No
+88,Female,Follow-up,28,0,Yes,No
+86,Female,General Checkup,9,3,No,Yes
+93,Female,General Checkup,27,0,Yes,No
+86,Male,General Checkup,9,0,Yes,No
+44,Male,General Checkup,7,0,Yes,No
+9,Male,Specialist,0,0,Yes,No
+37,Male,General Checkup,12,3,Yes,Yes
+74,Female,Follow-up,23,0,Yes,No
+36,Male,Specialist,8,0,Yes,No
+92,Female,General Checkup,21,1,Yes,No
+28,Female,Specialist,9,3,Yes,Yes
+42,Male,Follow-up,14,1,Yes,No
+43,Female,Specialist,4,2,Yes,No
+85,Male,General Checkup,21,0,No,No
+88,Male,Follow-up,15,0,No,No
+42,Male,Follow-up,12,0,Yes,No
+66,Female,General Checkup,21,2,No,Yes
+55,Male,General Checkup,24,0,Yes,No
+72,Female,Specialist,19,0,Yes,No
+48,Female,General Checkup,17,0,No,No
+91,Male,Follow-up,10,0,Yes,No
+22,Female,General Checkup,26,0,No,Yes
+27,Female,Follow-up,8,4,Yes,Yes
+93,Male,Specialist,15,0,No,No
+67,Male,General Checkup,1,1,Yes,No
+13,Female,General Checkup,25,1,Yes,No
